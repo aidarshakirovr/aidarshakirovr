@@ -1,0 +1,20 @@
+# Aidar Shakirov
+
+Сисадмин и DevOps, перехожу в информационную безопасность: AppSec, управление уязвимостями, SOC и пентест. Публичные репозитории — учебные лаборатории, которые можно запустить самому: с тестами, отчётами и живыми прогонами, а не только с конспектом.
+
+**English.** Systems administrator and DevOps engineer moving into security (AppSec, vulnerability management, SOC, and pentest). The public repos are hands-on labs with tests, reports, and live runs.
+
+## Проекты
+
+| Репозиторий | О чём | Чем подтверждено |
+|---|---|---|
+| [linux-audit](https://github.com/aidarshakirovr/linux-audit) | Аудит Linux по CIS Ubuntu 22.04/24.04 и MITRE ATT&CK: 136 проверок, HTML/JSON-отчёт и сравнение прогонов. | На фикстурах hardened = 100/100, vulnerable = 8/100. Живой прогон: 48/100 (44 PASS, 57 FAIL, 5 WARN, 30 SKIP). |
+| [vuln-management-lab](https://github.com/aidarshakirovr/vuln-management-lab) | Управление уязвимостями: OWASP Juice Shop, ручной пентест, ZAP, Nuclei, Trivy и учёт в DefectDojo. | Семь ручных находок (F-01…F-07) воспроизведены через curl на 127.0.0.1:3000. В официальный DefectDojo 3.5.400 импортированы ZAP (12), Nuclei (20), Trivy (287) и 7 ручных, итого 326 findings. Pytest на фикстурах проходит. |
+| [k8s-security-lab](https://github.com/aidarshakirovr/k8s-security-lab) | Пять атак на кластер kind: как ловит Falco и как блокирует Kyverno. | 77 проверок `kyverno test`, все проходят. Для каждого сценария в README есть живой результат: атака без политик, алерты Falco и блокировка манифеста. |
+| [ad-pentest-lab](https://github.com/aidarshakirovr/ad-pentest-lab) | Учебный стенд Active Directory: атаки, обнаружение по журналам Windows и защита. | Изолированная сеть VirtualBox, домен `lab.local`, DC01 на Windows Server 2022. В цикле: Kerberoasting, AS-REP Roasting, ACL abuse, NTLM relay / LLMNR, DCSync. |
+| [ad-detection-sigma](https://github.com/aidarshakirovr/ad-detection-sigma) | Sigma-правила как код для атак из ad-pentest-lab, тесты и запросы Splunk. | 8 правил, позитивные и негативные синтетические события. Статус experimental: правила не прогонялись на реальных EVTX стенда (WS01 ещё не в домене). |
+| [devsecops-pipeline-demo](https://github.com/aidarshakirovr/devsecops-pipeline-demo) | Security-гейты вокруг небольшого FastAPI-сервиса: секреты, SAST, SCA, образ, ZAP. | На чистом коде гейты проходят, учебные находки показывает отдельный прогон `make demo-fail`. Локальные команды выполнены 24 ноября 2026. Есть GitHub Actions CI. |
+
+## Стек
+
+Python, Bash, Ansible, Linux, Kubernetes (kind), Falco, Kyverno, Sigma, OWASP ZAP, Nuclei, Trivy, DefectDojo, CIS Benchmarks, MITRE ATT&CK, CVSS 3.1, Prometheus, Grafana, GitHub Actions.

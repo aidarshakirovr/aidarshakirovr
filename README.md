@@ -19,3 +19,12 @@
 ## Стек
 
 Python, Bash, Ansible, Linux, Kubernetes (kind), Falco, Kyverno, Sigma, OWASP ZAP, Nuclei, Trivy, DefectDojo, CIS Benchmarks, MITRE ATT&CK, CVSS 3.1, Prometheus, Grafana, GitHub Actions.
+
+## Практика
+
+- [ctf-writeups](https://github.com/aidarshakirovr/ctf-writeups) — разборы практических машин Hack The Box с фокусом на обнаружение и защиту.
+
+Пройденные машины Hack The Box Starting Point:
+
+- **Tier 0:** Meow, Fawn, Dancing, Redeemer
+- **Tier 1:** Appointment, Sequel, Responder

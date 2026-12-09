@@ -15,6 +15,9 @@
 | [ad-pentest-lab](https://github.com/aidarshakirovr/ad-pentest-lab) | Учебный стенд Active Directory: атаки, обнаружение по журналам Windows и защита. | Изолированная сеть VirtualBox, домен `lab.local`, DC01 на Windows Server 2022. В цикле: Kerberoasting, AS-REP Roasting, ACL abuse, NTLM relay / LLMNR, DCSync. |
 | [ad-detection-sigma](https://github.com/aidarshakirovr/ad-detection-sigma) | Sigma-правила как код для атак из ad-pentest-lab, тесты и запросы Splunk. | 9 правил, позитивные и негативные синтетические события. Статус experimental: правила не прогонялись на реальных EVTX стенда (WS01 ещё не в домене). |
 | [devsecops-pipeline-demo](https://github.com/aidarshakirovr/devsecops-pipeline-demo) | Security-гейты вокруг небольшого FastAPI-сервиса: секреты, SAST, SCA, образ, ZAP. | На чистом коде гейты проходят, учебные находки показывает отдельный прогон `make demo-fail`. Локальные команды выполнены 24 ноября 2026. Есть GitHub Actions CI. |
+| [ctf-writeups](https://github.com/aidarshakirovr/ctf-writeups) | Разборы машин Hack The Box с фокусом на Detection и Remediation (Appointment, Sequel, Responder). | Три разбора с реальным выводом команд, разделами обнаружения и защиты. |
+| [web-api-pentest-report](https://github.com/aidarshakirovr/web-api-pentest-report) | Локальный пентест OWASP crAPI и Juice Shop: 8 находок с CVSS 3.1. | Все 8 findings воспроизведены 24.11.2026 на 127.0.0.1. Есть PoC-скрипты и CI. |
+| [monitoring-alerting-stack](https://github.com/aidarshakirovr/monitoring-alerting-stack) | Стек мониторинга с упором на безопасность: Prometheus, Grafana, Alertmanager. | Живой прогон 09.11.2026: 9 target Prometheus в состоянии up, 25 правил с health=ok. Тестовый алерт ExporterDown дошёл до FIRING и принят Alertmanager. Роль Ansible `monitoring_textfile` прогнана в контейнере с systemd. |
 
 ## Стек
 

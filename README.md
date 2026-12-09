@@ -37,3 +37,7 @@ Python, Bash, Ansible, Linux, Kubernetes (kind), Falco, Kyverno, Sigma, OWASP ZA
 
 - **Tier 0:** Meow, Fawn, Dancing, Redeemer
 - **Tier 1:** Appointment, Sequel, Responder
+
+## Контакты
+
+- Резюме на hh: [kazan.hh.ru](https://kazan.hh.ru/resume/96fdb5a6ff115630160039ed1f414931354966)

@@ -22,7 +22,13 @@ Python, Bash, Ansible, Linux, Kubernetes (kind), Falco, Kyverno, Sigma, OWASP ZA
 
 ## Практика
 
-- [ctf-writeups](https://github.com/aidarshakirovr/ctf-writeups) — разборы практических машин Hack The Box с фокусом на обнаружение и защиту.
+- [ctf-writeups](https://github.com/aidarshakirovr/ctf-writeups) — разборы практических машин Hack The Box с фокусом на обнаружение и защиту (Detection / Remediation).
+
+Разборы:
+
+- [Appointment](https://github.com/aidarshakirovr/ctf-writeups/blob/main/htb/appointment.md) — SQL-инъекция, обход логина
+- [Sequel](https://github.com/aidarshakirovr/ctf-writeups/blob/main/htb/sequel.md) — доступ к MariaDB без пароля
+- [Responder](https://github.com/aidarshakirovr/ctf-writeups/blob/main/htb/responder.md) — RFI → перехват NTLMv2 → WinRM
 
 Пройденные машины Hack The Box Starting Point:
 

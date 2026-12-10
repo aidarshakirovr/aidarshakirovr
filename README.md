@@ -8,7 +8,7 @@
 
 ## Практика и CTF
 
-- **TryHackMe:** [aidarshakirovr](https://tryhackme.com/p/aidarshakirovr) — Intro to Offensive Security, Junior Security Analyst Intro, Introduction to SIEM, Advent of Cyber 2026 (в процессе).
+- **TryHackMe:** [aidarshakirovr](https://tryhackme.com/p/aidarshakirovr) — Intro to Offensive Security, Junior Security Analyst Intro, Introduction to SIEM, Advent of Cyber 2026 (Warmup + 10/24 дней, в процессе).
 - **Hack The Box:** `aidarshakirov27` — Starting Point Tier 0–1:
   - **Tier 0:** Meow, Fawn, Dancing, Redeemer
   - **Tier 1:** Appointment, Sequel, Responder

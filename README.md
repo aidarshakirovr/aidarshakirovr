@@ -1,10 +1,31 @@
-# Aidar Shakirov
+<div align="center">
 
-**Информационная безопасность: DevSecOps, SOC / Blue Team, управление уязвимостями, AppSec.** База — 3,5 года системного администрирования и DevOps (Linux, Docker/Kubernetes, CI/CD, Ansible, мониторинг и логирование), поэтому разбираю атаки и со стороны защиты: какие следы они оставляют и как их закрыть в инфраструктуре.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="Aidar Shakirov — информационная безопасность: DevSecOps, SOC / Blue Team, AppSec, управление уязвимостями" width="100%">
+</picture>
+
+**Информационная безопасность: DevSecOps, SOC / Blue Team, управление уязвимостями, AppSec.**
+
+База — 3,5 года системного администрирования и DevOps (Linux, Docker/Kubernetes, CI/CD, Ansible, мониторинг и логирование), поэтому разбираю атаки и со стороны защиты: какие следы они оставляют и как их закрыть в инфраструктуре.
 
 Публичные репозитории — практические ИБ-лаборатории, которые можно запустить самому: с тестами, отчётами и живыми прогонами, а не только с конспектом.
 
 **English.** Information security engineer (DevSecOps, SOC / Blue Team, vulnerability management, AppSec) with 3.5 years in Linux system administration and DevOps. The public repos are hands-on security labs with tests, reports, and live runs.
+
+<a href="https://kazan.hh.ru/resume/96fdb5a6ff115630160039ed1f414931354966"><img src="./assets/badge-resume.svg" alt="Резюме на hh.ru" height="30"></a>
+<a href="https://tryhackme.com/p/aidarshakirovr"><img src="./assets/badge-tryhackme.svg" alt="TryHackMe: aidarshakirovr" height="30"></a>
+
+<img src="./assets/badge-linux.svg" alt="Linux" height="24">
+<img src="./assets/badge-docker.svg" alt="Docker" height="24">
+<img src="./assets/badge-kubernetes.svg" alt="Kubernetes" height="24">
+<img src="./assets/badge-ansible.svg" alt="Ansible" height="24">
+<img src="./assets/badge-python.svg" alt="Python" height="24">
+<img src="./assets/badge-sigma.svg" alt="Sigma" height="24">
+<img src="./assets/badge-zap.svg" alt="OWASP ZAP" height="24">
+<img src="./assets/badge-trivy.svg" alt="Trivy" height="24">
+
+</div>
 
 ## Практика и CTF
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 188" width="1000" height="188" role="img" aria-labelledby="title">
-<title id="title">Aidar Shakirov · Infrastructure Security · DevSecOps</title>
+<title id="title">Aidar Shakirov · Infrastructure Security · DevSecOps · SOC / Blue Team · AppSec</title>
 <rect width="1000" height="188" rx="18" fill="#0d1929"/>
 <g stroke="#263f55" stroke-width="3" fill="none">
 <path d="M706 0v36h88l52 52h154M728 188v-34h66l52-66h74V0M865 188v-38h50l35-35h50"/>
@@ -7,6 +7,7 @@
 </g>
 <g fill="#59d3bc"><circle cx="846" cy="88" r="11"/><circle cx="920" cy="36" r="6"/><circle cx="794" cy="154" r="6"/><circle cx="915" cy="150" r="6"/><rect x="39" y="41" width="7" height="106" rx="3"/></g>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="72" y="90" font-size="62" font-weight="700" fill="#f0f6ff">Aidar Shakirov</text>
-<text x="74" y="140" font-size="34" font-weight="500" fill="#a5c8ff">Infrastructure Security · DevSecOps</text>
+<text x="72" y="80" font-size="56" font-weight="700" fill="#f0f6ff">Aidar Shakirov</text>
+<text x="74" y="122" font-size="30" font-weight="500" fill="#a5c8ff">Infrastructure Security · DevSecOps</text>
+<text x="74" y="160" font-size="23" font-weight="600" fill="#59d3bc">SOC / Blue Team · AppSec · Управление уязвимостями</text>
 </g></svg>

@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Айдар Шакиров — защита инфраструктуры и DevSecOps" width="100%">
+  <img src="./assets/header-light.svg" alt="Айдар Шакиров — защита инфраструктуры, DevSecOps, SOC / Blue Team и AppSec" width="100%">
 </picture>
 
-**Айдар Шакиров · Защита инфраструктуры и DevSecOps · Удалённо по РФ**
+**Айдар Шакиров · Защита инфраструктуры, DevSecOps, SOC и AppSec · Удалённо по РФ**
 
 У меня 3,5 года опыта в системном администрировании и DevOps. Сейчас перехожу в информационную безопасность. Пишу на Python инструменты для аудита Linux и разбора событий ИБ. В учебных проектах показываю, как заметить изменение настроек, отследить исправление и проверить результат.
 
@@ -15,7 +15,9 @@
 
 Платформа собирает отчёты [linux-audit](https://github.com/aidarshakirovr/linux-audit) по 138 проверкам, показывает изменения конфигурации и помогает отслеживать сроки устранения нарушений. Можно увидеть, какие отклонения вернулись после исправления.
 
-[Вид панели](https://github.com/aidarshakirovr/infrastructure-security-platform/blob/main/docs/dashboard.png) · [Запуск демо](https://github.com/aidarshakirovr/infrastructure-security-platform#демонстрационные-данные) · [CI](https://github.com/aidarshakirovr/infrastructure-security-platform/actions)
+<a href="https://github.com/aidarshakirovr/infrastructure-security-platform"><img src="https://raw.githubusercontent.com/aidarshakirovr/infrastructure-security-platform/main/docs/dashboard.png" alt="Веб-панель Infrastructure Security Platform на демонстрационных данных" width="100%"></a>
+
+[![CI](https://github.com/aidarshakirovr/infrastructure-security-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/aidarshakirovr/infrastructure-security-platform/actions/workflows/ci.yml) · [Запуск демо](https://github.com/aidarshakirovr/infrastructure-security-platform#демонстрационные-данные)
 
 ### [AI Security Gateway](https://github.com/aidarshakirovr/ai-security-gateway)
 
